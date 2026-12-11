@@ -1,0 +1,6 @@
+{
+  "version": "2.2.0",
+  "notes": "New Remote tab: every input, power, volume, mute, sound modes, Quick Select, the setup menu, Zone 2 and 3, dimmer, sleep, ECO and tuner\nUpdates no longer need an access token (the old one is deleted)\nThe icon in About is drawn correctly",
+  "zip": "DRIP-2.2.0-portable.zip",
+  "sha256": "f62418744edb99a5f4f6b3204e44dec730681715ca0cbf236079b1e3c74f48ae"
+}
