@@ -1,6 +1,6 @@
 {
-  "version": "2.3.1",
-  "notes": "Dark mode: list boxes, tick boxes and scroll bars now match the dark theme\nA ticked box is easy to see (\"Turn the Denon on first\" looked unticked)",
-  "zip": "DRIP-2.3.1-portable.zip",
-  "sha256": "48c84efeee41b5b3ef568730b40fe45b16573168c403c84e86adabf3fd9f2485"
+  "version": "2.3.2",
+  "notes": "Text is larger and easier to read (14 px, Windows 11 style)",
+  "zip": "DRIP-2.3.2-portable.zip",
+  "sha256": "0d2999a1eebf0db7fc384e004d8a6ec2e9e2082e9b09351e8e948508b62cb2fa"
 }
