@@ -1,6 +1,6 @@
 {
-  "version": "2.3.3",
-  "notes": "Text size is now a slider: 70% to 200%.",
-  "zip": "DRIP-2.3.3-portable.zip",
-  "sha256": "d1f28ce37d99b3a0a0131a07cf7978cf6ccc429b2559d5aa2cf2d0ff04151c24"
+  "version": "2.4.0",
+  "notes": "Settings and About are now tabs at the top of the window (the Options menu is gone). Theme and Text size changes apply at once and Settings stays open.",
+  "zip": "DRIP-2.4.0-portable.zip",
+  "sha256": "689a8b2514029a6fc45862edcdab741400ec03450cf00e74a9805f72b2cb3774"
 }
