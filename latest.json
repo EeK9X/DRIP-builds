@@ -1,6 +1,6 @@
 {
-  "version": "2.4.1",
-  "notes": "The Text size slider now has 5 stops (70%, 85%, 100%, 125%, 150%) with 100% in the middle and a dot on the track at each stop. A saved 175% or 200% becomes 150%.",
-  "zip": "DRIP-2.4.1-portable.zip",
-  "sha256": "f1e0073f6fc672a1563458c25cecbd64e30a8c1b86109c2df2e478ffc1ba3c8d"
+  "version": "2.4.2",
+  "notes": "Tab names, headings and buttons now use Windows 11's Segoe UI Variable font, like the rest of the text (Windows 10 keeps Segoe UI).",
+  "zip": "DRIP-2.4.2-portable.zip",
+  "sha256": "498fa9369dd2eadd1313a5c7b1a3e51f53c123964c58e4cdb5854a92f1235fae"
 }
