@@ -1,6 +1,6 @@
 {
-  "version": "2.4.3",
-  "notes": "Fixes uninstall, settings copies, presets and Undo. Uninstall now deletes only DRIP's own files, a damaged settings file is restored from your settings copy, and DRIP waits for the Denon to finish before it closes.",
-  "zip": "DRIP-2.4.3-portable.zip",
-  "sha256": "9fe9ecd5816206b226ef20f7763109ec7c3d8807140f94dcac795776abbb46ee"
+  "version": "2.4.4",
+  "notes": "A damaged change history now comes back from your settings copy, so Undo keeps working. DRIP no longer starts in a folder where another program keeps its settings, and a press on the Remote tab no longer brings back an earlier input.",
+  "zip": "DRIP-2.4.4-portable.zip",
+  "sha256": "6d74bb40bfb062156e3f108a352de8252a3b80273a4c69aac428b763adbac1d6"
 }
