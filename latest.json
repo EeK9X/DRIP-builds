@@ -1,0 +1,6 @@
+{
+  "version": "2.4.3-rust.1",
+  "notes": "First preview of DRIP rebuilt in Rust. It opens faster, uses less memory and runs next to the normal DRIP. Not tried on a real receiver yet.",
+  "zip": "DRIP-Rust-2.4.3-rust.1-portable.zip",
+  "sha256": "0531b25e9acd1f112916a2be1e04bf29837412b4057ff2f004fae9d62e538950"
+}
