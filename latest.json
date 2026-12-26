@@ -1,6 +1,6 @@
 {
-  "version": "2.4.3-rust.1",
-  "notes": "First preview of DRIP rebuilt in Rust. It opens faster, uses less memory and runs next to the normal DRIP. Not tried on a real receiver yet.",
-  "zip": "DRIP-Rust-2.4.3-rust.1-portable.zip",
-  "sha256": "0531b25e9acd1f112916a2be1e04bf29837412b4057ff2f004fae9d62e538950"
+  "version": "2.4.3-rust.2",
+  "notes": "Rust preview. Fixes: a lost or damaged history comes back from the settings copy, presets and history reach a copy that was out of reach, and settings are safer when the copy's drive is away.",
+  "zip": "DRIP-Rust-2.4.3-rust.2-portable.zip",
+  "sha256": "a2ced44af68abf76083fc2688ec94d6a1a8ce85461dd7a5234b90fb6d168c362"
 }
